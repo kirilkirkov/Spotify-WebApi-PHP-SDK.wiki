@@ -1,1 +1,1 @@
-Welcome to the Spotify-WebApi-PHP-SDK wiki!
+* Albums Services - https://github.com/kirilkirkov/Spotify-WebApi-PHP-SDK/wiki/Service-Albums
