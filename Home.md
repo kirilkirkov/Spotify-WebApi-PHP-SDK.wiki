@@ -1,3 +1,6 @@
+# Installation
+_composer require kirilkirkov/spotify-webapi-sdk_
+
 ## All available functionalities
 https://github.com/kirilkirkov/Spotify-WebApi-PHP-SDK/wiki/Functions-and-examples
 
