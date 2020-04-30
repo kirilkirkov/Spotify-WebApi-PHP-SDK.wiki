@@ -11,6 +11,7 @@ $spotifyWebApi = new SpotifyWebApi([
 
 ### Search for an Item
 equal to - https://developer.spotify.com/documentation/web-api/reference/search/search/
+
 A comma-separated list of item types to search across. Valid types are: album , artist, playlist, and track.
 ```
 $type = 'album, artist, playlist, track';
