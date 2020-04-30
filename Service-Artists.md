@@ -13,7 +13,7 @@ $spotifyWebApi = new SpotifyWebApi([
 equal to - https://developer.spotify.com/documentation/web-api/reference/artists/get-artist/
 ```
 $response = $spotifyWebApi->api()->provider(
-        \SpotifyWebAPI\SpotifyServices::artists()::getArtist('0VjIjW4GlUZAMYd2vXMi3b')
+        \SpotifyWebAPI\SpotifyServices::artists()::getArtist('4k1ELeJKT1ISyDv8JivPpB')
 )->getResult();
 ```
 
@@ -21,7 +21,7 @@ $response = $spotifyWebApi->api()->provider(
 equal to - https://developer.spotify.com/documentation/web-api/reference/artists/get-artists-albums/
 ```
 $response = $spotifyWebApi->api()->provider(
-        \SpotifyWebAPI\SpotifyServices::artists()::getArtistAlbums('0VjIjW4GlUZAMYd2vXMi3b')
+        \SpotifyWebAPI\SpotifyServices::artists()::getArtistAlbums('4k1ELeJKT1ISyDv8JivPpB')
 )->getResult();
 ```
 
@@ -29,7 +29,7 @@ $response = $spotifyWebApi->api()->provider(
 equal to - https://developer.spotify.com/documentation/web-api/reference/artists/get-artists-top-tracks/
 ```
 $response = $spotifyWebApi->api()->provider(
-        \SpotifyWebAPI\SpotifyServices::artists()::getArtistTopTracks('0VjIjW4GlUZAMYd2vXMi3b')
+        \SpotifyWebAPI\SpotifyServices::artists()::getArtistTopTracks('4k1ELeJKT1ISyDv8JivPpB')
 )->getResult();
 ```
 
@@ -38,7 +38,7 @@ $response = $spotifyWebApi->api()->provider(
 equal to - https://developer.spotify.com/documentation/web-api/reference/artists/get-related-artists/
 ```
 $response = $spotifyWebApi->api()->provider(
-        \SpotifyWebAPI\SpotifyServices::artists()::getArtistRelatedArtists('0VjIjW4GlUZAMYd2vXMi3b')
+        \SpotifyWebAPI\SpotifyServices::artists()::getArtistRelatedArtists('4k1ELeJKT1ISyDv8JivPpB')
 )->getResult();
 ```
 
@@ -46,6 +46,6 @@ $response = $spotifyWebApi->api()->provider(
 equal to - https://developer.spotify.com/documentation/web-api/reference/artists/get-several-artists/
 ```
 $response = $spotifyWebApi->api()->provider(
-        \SpotifyWebAPI\SpotifyServices::artists()::getArtists(['0VjIjW4GlUZAMYd2vXMi3b', '3PfIrDoz19wz7qK7tYeu62'])
+        \SpotifyWebAPI\SpotifyServices::artists()::getArtists(['4k1ELeJKT1ISyDv8JivPpB', '5eKLa1xyHLq8ERWmT1CRHj'])
 )->getResult();
 ```
