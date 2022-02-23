@@ -13,8 +13,9 @@ $spotifyWebApi = new SpotifyWebApi([
 equal to - https://developer.spotify.com/documentation/web-api/reference/search/search/
 
 A comma-separated list of item types to search across. Valid types are: album , artist, playlist, and track.
+note that should not have space between commas!
 ```
-$type = 'album, artist, playlist, track';
+$type = 'album,artist,playlist,track';
 $response = $spotifyWebApi->api()->provider(
         \SpotifyWebAPI\SpotifyServices::search()::search('Query String', $type)
 )->getResult();
